@@ -1,5 +1,5 @@
 # 💫 About Me:
-Soy estudiante de desarrollo de software me gusta mucho la computación y quiero seguir aprendiendo mas cosas para poder ser un profecional<br>soy un programador eficiente y responsable<br><br>Quiero seguir creciendo en el ámbito de programador y crear muchas paginas we 
+Estudiante de primer año de bachillerato apasionado por la tecnología y la programación, con un fuerte deseo de desarrollarse en el mundo del software. Posee una mentalidad analítica, facilidad para las matemáticas y un aprendizaje rápido para la lógica de código. Comprometido con su formación académica y con el desarrollo de proyectos personales básicos para poner en práctica los conocimientos adquiridos en clase.<br>
 
 
 ## 🌐 Socials:
